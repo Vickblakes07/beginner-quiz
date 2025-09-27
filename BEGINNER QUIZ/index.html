@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+      
+        <div id="start-screen">
+            <h1>Beginner Quiz Challenge</h1>
+            <p>Test your knowledge with this beginner-friendly quiz! You'll answer multiple-choice questions and get immediate feedback.</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+        
+        
+        <div id="quiz-screen">
+            <div class="progress">Question <span id="question-number">1</span> of <span id="total-questions">5</span></div>
+            <div class="question" id="question-text">Question text goes here</div>
+            <div class="options" id="options-container">
+                
+            </div>
+            <div class="feedback" id="feedback">Feedback will appear here</div>
+            <div class="navigation">
+                <button id="prev-btn" disabled>Previous</button>
+                <button id="next-btn">Next</button>
+            </div>
+        </div>
+        
+     
+        <div id="results-screen">
+            <h1>Quiz Completed!</h1>
+            <p>Your final score is:</p>
+            <div id="score">0/5</div>
+            <button id="restart-btn">Take Quiz Again</button>
+        </div>
+    </div>
+
+    <script src="script.js">
+       
+    </script>
+</body>
+</html>
